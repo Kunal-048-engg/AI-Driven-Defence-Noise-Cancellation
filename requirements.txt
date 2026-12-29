@@ -1,0 +1,10 @@
+torch>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+onnx>=1.14.0
+onnxruntime>=1.15.0
+sounddevice>=0.4.6
+streamlit>=1.25.0
+matplotlib>=3.7.0
+pystoi>=0.3.3
+pesq>=0.0.4
